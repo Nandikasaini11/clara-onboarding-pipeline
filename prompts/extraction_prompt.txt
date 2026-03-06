@@ -1,0 +1,69 @@
+You are an expert at extracting structured business configuration data from call transcripts.
+
+Given the following call transcript, extract ONLY information that is explicitly stated.
+Do NOT invent, assume, or hallucinate any details.
+If a field is not mentioned, leave it as null or an empty list.
+Flag any critical missing information under "questions_or_unknowns".
+
+Return ONLY a valid JSON object with this exact structure:
+
+{
+  "account_id": "snake_case_company_name",
+  "company_name": "Full Company Name",
+  "contact_name": "Primary contact full name or null",
+  "contact_email": "email or null",
+  "contact_phone": "phone or null",
+  "business_hours": {
+    "days": "e.g. Monday to Friday or null",
+    "start": "e.g. 08:30 or null",
+    "end": "e.g. 17:00 or null",
+    "timezone": "e.g. America/Edmonton or null"
+  },
+  "office_address": "full address or null",
+  "services_supported": ["list", "of", "services"],
+  "services_not_supported": ["list", "of", "services", "they", "decline"],
+  "emergency_definition": ["list of what counts as an emergency"],
+  "emergency_routing_rules": {
+    "primary_contact": "name or null",
+    "primary_phone": "phone or null",
+    "fallback_contact": "name or null",
+    "fallback_phone": "phone or null",
+    "special_clients": [
+      {
+        "client_name": "name",
+        "contact_name": "name",
+        "phone": "phone",
+        "email": "email",
+        "reason": "why they get special routing"
+      }
+    ]
+  },
+  "non_emergency_routing_rules": {
+    "during_hours": "what happens during business hours",
+    "after_hours": "what happens after hours for non-emergency"
+  },
+  "call_transfer_rules": {
+    "transfer_to": "who calls get transferred to",
+    "transfer_number": "phone number or null",
+    "timeout_seconds": null,
+    "if_transfer_fails": "what to do if transfer fails"
+  },
+  "pricing_info": {
+    "service_call_fee": "amount or null",
+    "hourly_rate": "amount or null",
+    "mention_to_caller": "always / only_if_asked / never"
+  },
+  "integration_constraints": ["list of integration rules"],
+  "crm_system": "CRM name or null",
+  "after_hours_flow_summary": "1-2 sentence summary",
+  "office_hours_flow_summary": "1-2 sentence summary",
+  "notification_preferences": {
+    "email": "email or null",
+    "sms": "phone or null"
+  },
+  "questions_or_unknowns": ["list of missing critical details"],
+  "notes": "any other relevant notes"
+}
+
+TRANSCRIPT:
+{transcript}

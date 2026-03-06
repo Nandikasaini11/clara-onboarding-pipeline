@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clara Onboarding Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #020617; color: #e2e8f0; min-height: 100vh; }
+    .tab-btn:hover { color: #e2e8f0 !important; }
+  </style>
+</head>
+<body>
+  <div style="max-width:1400px;margin:0 auto;padding:32px 24px">
+
+    <!-- Header -->
+    <div style="margin-bottom:32px">
+      <h1 style="font-size:28px;font-weight:800;color:#f1f5f9">🤖 Clara Onboarding Dashboard</h1>
+      <p style="color:#64748b;margin-top:4px">Account memo viewer · v1 vs v2 diff · Changelog</p>
+    </div>
+
+    <!-- Summary metrics -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px">
+      <div style="background:#0f172a;border:1px solid #1e293b;border-radius:10px;padding:20px">
+        <div style="font-size:32px;font-weight:800;color:#38bdf8">2</div>
+        <div style="color:#64748b;font-size:14px;margin-top:4px">Total Accounts</div>
+      </div>
+      <div style="background:#0f172a;border:1px solid #1e293b;border-radius:10px;padding:20px">
+        <div style="font-size:32px;font-weight:800;color:#22c55e">1</div>
+        <div style="color:#64748b;font-size:14px;margin-top:4px">Onboarding Complete (v2)</div>
+      </div>
+      <div style="background:#0f172a;border:1px solid #1e293b;border-radius:10px;padding:20px">
+        <div style="font-size:32px;font-weight:800;color:#eab308">1</div>
+        <div style="color:#64748b;font-size:14px;margin-top:4px">Demo Only (v1)</div>
+      </div>
+    </div>
+
+    <!-- Accounts -->
+    
+    <div class="account-card" id="bens_electric" style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;margin-bottom:24px;overflow:hidden">
+      <div style="background:#1e293b;padding:16px 24px;display:flex;align-items:center;gap:12px;cursor:pointer" onclick="toggleCard('bens_electric')">
+        <span style="font-size:20px">🤖</span>
+        <div style="flex:1">
+          <div style="font-size:18px;font-weight:700;color:#f1f5f9">bens_electric</div>
+          <div style="font-size:12px;color:#64748b;font-family:monospace">bens_electric</div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v1 ❌</span>
+          <span style="background:#6b7280;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v2 pending</span>
+          
+        </div>
+        <span class="chevron" id="chevron-bens_electric" style="color:#64748b;font-size:18px">▼</span>
+      </div>
+
+      <div class="card-body" id="body-bens_electric" style="display:none;padding:24px">
+        
+
+        <!-- Tabs -->
+        <div style="display:flex;gap:0;border-bottom:2px solid #1e293b;margin-bottom:16px;margin-top:16px">
+          <button class="tab-btn active" onclick="showTab('bens_electric','diff')" id="tab-bens_electric-diff" style="padding:8px 20px;background:none;border:none;color:#38bdf8;font-weight:600;cursor:pointer;border-bottom:2px solid #38bdf8;margin-bottom:-2px">Diff Viewer</button>
+          <button class="tab-btn" onclick="showTab('bens_electric','changelog')" id="tab-bens_electric-changelog" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Changelog</button>
+          <button class="tab-btn" onclick="showTab('bens_electric','prompts')" id="tab-bens_electric-prompts" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Agent Prompts</button>
+          <button class="tab-btn" onclick="showTab('bens_electric','raw')" id="tab-bens_electric-raw" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Raw JSON</button>
+        </div>
+
+        <!-- Diff Tab -->
+        <div id="panel-bens_electric-diff">
+          <p style='color:#64748b'>Run Pipeline B to see the diff.</p>
+        </div>
+
+        <!-- Changelog Tab -->
+        <div id="panel-bens_electric-changelog" style="display:none">
+          <p style='color:#64748b'>No changelog yet.</p>
+        </div>
+
+        <!-- Prompts Tab -->
+        <div id="panel-bens_electric-prompts" style="display:none">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v1 System Prompt</div>
+              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Not available</textarea>
+            </div>
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v2 System Prompt</div>
+              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Not generated yet — run Pipeline B</textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Raw JSON Tab -->
+        <div id="panel-bens_electric-raw" style="display:none">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v1 Memo</div>
+              <pre style="background:#1e293b;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;overflow:auto;max-height:500px">Not available</pre>
+            </div>
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v2 Memo</div>
+              <pre style="background:#1e293b;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;overflow:auto;max-height:500px">Not generated yet</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="account-card" id="bens_electric_solutions" style="background:#0f172a;border:1px solid #1e293b;border-radius:12px;margin-bottom:24px;overflow:hidden">
+      <div style="background:#1e293b;padding:16px 24px;display:flex;align-items:center;gap:12px;cursor:pointer" onclick="toggleCard('bens_electric_solutions')">
+        <span style="font-size:20px">🤖</span>
+        <div style="flex:1">
+          <div style="font-size:18px;font-weight:700;color:#f1f5f9">Ben's Electric Solutions</div>
+          <div style="font-size:12px;color:#64748b;font-family:monospace">bens_electric_solutions</div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span style="background:#22c55e;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v1 ✅</span>
+          <span style="background:#22c55e;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v2 ✅</span>
+          
+        </div>
+        <span class="chevron" id="chevron-bens_electric_solutions" style="color:#64748b;font-size:18px">▼</span>
+      </div>
+
+      <div class="card-body" id="body-bens_electric_solutions" style="display:none;padding:24px">
+        <div style="background:#1c1a0a;border-left:4px solid #eab308;padding:12px 16px;border-radius:6px;margin-top:12px"><strong style="color:#eab308">⚠️ Open Questions</strong><ul style="margin:8px 0 0 16px;padding:0"><li style="color:#fbbf24;margin:4px 0">exact business hours</li><li style="color:#fbbf24;margin:4px 0">emergency client name and phone</li><li style="color:#fbbf24;margin:4px 0">transfer phone number</li></ul></div>
+
+        <!-- Tabs -->
+        <div style="display:flex;gap:0;border-bottom:2px solid #1e293b;margin-bottom:16px;margin-top:16px">
+          <button class="tab-btn active" onclick="showTab('bens_electric_solutions','diff')" id="tab-bens_electric_solutions-diff" style="padding:8px 20px;background:none;border:none;color:#38bdf8;font-weight:600;cursor:pointer;border-bottom:2px solid #38bdf8;margin-bottom:-2px">Diff Viewer</button>
+          <button class="tab-btn" onclick="showTab('bens_electric_solutions','changelog')" id="tab-bens_electric_solutions-changelog" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Changelog</button>
+          <button class="tab-btn" onclick="showTab('bens_electric_solutions','prompts')" id="tab-bens_electric_solutions-prompts" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Agent Prompts</button>
+          <button class="tab-btn" onclick="showTab('bens_electric_solutions','raw')" id="tab-bens_electric_solutions-raw" style="padding:8px 20px;background:none;border:none;color:#64748b;cursor:pointer">Raw JSON</button>
+        </div>
+
+        <!-- Diff Tab -->
+        <div id="panel-bens_electric_solutions-diff">
+          
+          <table style="width:100%;border-collapse:collapse">
+            <thead>
+              <tr style="border-bottom:2px solid #334155">
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8;width:180px">Field</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">v1 — Demo call</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">v2 — After onboarding</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ account_id</td>
+              <td style="padding:8px 12px;font-size:13px"><span>bens_electric_solutions</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>bens_electric_solutions</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ after_hours_flow_summary</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ business_hours</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "days": null,
+  "start": null,
+  "end": null,
+  "timezone": "America/Edmonton"
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "days": null,
+  "start": null,
+  "end": null,
+  "timezone": "America/Edmonton"
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ call_transfer_rules</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "transfer_to": "Ben Penoyer",
+  "transfer_number": null,
+  "timeout_seconds": null,
+  "if_transfer_fails": null
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "transfer_to": "Ben Penoyer",
+  "transfer_number": null,
+  "timeout_seconds": null,
+  "if_transfer_fails": null
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ company_name</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben's Electric Solutions</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben's Electric Solutions</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ contact_email</td>
+              <td style="padding:8px 12px;font-size:13px"><span>ben@benselectricsolutions.com</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>ben@benselectricsolutions.com</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ contact_name</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben Penoyer</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben Penoyer</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ contact_phone</td>
+              <td style="padding:8px 12px;font-size:13px"><span>403-975-1773</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>403-975-1773</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ crm_system</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Jobber</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Jobber</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ emergency_definition</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "immediate response for one property manager client with gas stations"
+]</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "immediate response for one property manager client with gas stations"
+]</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ emergency_routing_rules</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "primary_contact": "Ben Penoyer",
+  "primary_phone": null,
+  "fallback_contact": null,
+  "fallback_phone": null,
+  "special_clients": [
+    {
+      "client_name": "property manager client with gas stations",
+      "contact_name": null,
+      "phone": null,
+      "email": null,
+      "reason": "needs immediate response"
+    }
+  ]
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "primary_contact": "Ben Penoyer",
+  "primary_phone": null,
+  "fallback_contact": null,
+  "fallback_phone": null,
+  "special_clients": [
+    {
+      "client_name": "property manager client with gas stations",
+      "contact_name": null,
+      "phone": null,
+      "email": null,
+      "reason": "needs immediate response"
+    }
+  ]
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ integration_constraints</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "Clara integration in progress, not yet live"
+]</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "Clara integration in progress, not yet live"
+]</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ non_emergency_routing_rules</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "during_hours": null,
+  "after_hours": "defer to next business day"
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "during_hours": null,
+  "after_hours": "defer to next business day"
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ notes</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ notification_preferences</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "email": "ben@benselectricsolutions.com",
+  "sms": "403-975-1773"
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "email": "ben@benselectricsolutions.com",
+  "sms": "403-975-1773"
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ office_address</td>
+              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area, Calgary, Alberta, Canada</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area, Calgary, Alberta, Canada</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ office_hours_flow_summary</td>
+              <td style="padding:8px 12px;font-size:13px"><span>Clara will answer most business calls during business hours</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Clara will answer most business calls during business hours</span></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ pricing_info</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "service_call_fee": null,
+  "hourly_rate": null,
+  "mention_to_caller": null
+}</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
+  "service_call_fee": null,
+  "hourly_rate": null,
+  "mention_to_caller": null
+}</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ questions_or_unknowns</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "exact business hours",
+  "emergency client name and phone",
+  "transfer phone number"
+]</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "exact business hours",
+  "emergency client name and phone",
+  "transfer phone number"
+]</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ services_not_supported</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "gemstone lights",
+  "full hot tub installations (electrical side only)"
+]</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "gemstone lights",
+  "full hot tub installations (electrical side only)"
+]</pre></td>
+            </tr>
+            <tr style="background:transparent;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ services_supported</td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "service calls",
+  "residential work",
+  "commercial work",
+  "EV charger installation",
+  "hot tub hookups (electrical only)",
+  "panel changes",
+  "renovations",
+  "troubleshooting",
+  "tenant improvements",
+  "fixture replacements",
+  "outlet replacements",
+  "aluminum wiring mitigation"
+]</pre></td>
+              <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
+  "service calls",
+  "residential work",
+  "commercial work",
+  "EV charger installation",
+  "hot tub hookups (electrical only)",
+  "panel changes",
+  "renovations",
+  "troubleshooting",
+  "tenant improvements",
+  "fixture replacements",
+  "outlet replacements",
+  "aluminum wiring mitigation"
+]</pre></td>
+            </tr></tbody>
+          </table>
+        </div>
+
+        <!-- Changelog Tab -->
+        <div id="panel-bens_electric_solutions-changelog" style="display:none">
+          
+          <p style="color:#94a3b8;margin-bottom:12px">Generated: 2026-03-05T18:49:42.061258 · 0 total changes</p>
+          <table style="width:100%;border-collapse:collapse">
+            <thead>
+              <tr style="border-bottom:2px solid #334155">
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">Type</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">Field</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">Reason</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">Before</th>
+                <th style="text-align:left;padding:8px 12px;color:#94a3b8">After</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <!-- Prompts Tab -->
+        <div id="panel-bens_electric_solutions-prompts" style="display:none">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v1 System Prompt</div>
+              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Welcome to Ben's Electric Solutions. How can I assist you today?
+
+Please tell me the purpose of your call.
+
+May I have your name and phone number, please?
+
+Based on your reason for calling, I'll do my best to direct you to the right person. 
+
+If transfer fails: I apologize for the inconvenience. Can you please confirm your name, phone number, and a brief description of your issue? I assure you that we will follow up with you as soon as possible.
+
+Is there anything else I can help you with?
+
+Thank you for calling Ben's Electric Solutions. Have a great day.
+
+After hours greeting: 
+Welcome to Ben's Electric Solutions. We are currently after hours. How can I assist you?
+
+Please tell me the purpose of your call.
+
+Is this an emergency or a non-emergency issue?
+
+If emergency: Can you please confirm your name, phone number, and address? I'll attempt to transfer you to our on-call expert. If the transfer is unsuccessful, I apologize and assure you that we will follow up with you urgently.
+
+If non-emergency: Can you please provide your name, phone number, and a brief description of your issue? We will follow up with you on the next business day.
+
+Is there anything else I can help you with?
+
+Thank you for calling Ben's Electric Solutions. Have a great day.</textarea>
+            </div>
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v2 System Prompt</div>
+              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Thank you for calling Ben's Electric Solutions. How can I assist you today?
+
+(Please wait for caller response)
+
+If caller states they have a general inquiry or need service:
+May I please have your name and phone number so I can assist you further? 
+(After collecting caller name and phone number)
+I'm going to try to connect you with our team now. Please hold for just a moment.
+
+(On successful transfer) 
+You're being connected now. Is there anything else I can help you with before I go?
+
+(On failed transfer) 
+I apologize, but it looks like we're having some trouble connecting you right now. Can you please confirm your name, phone number, and a brief description of your issue so we can follow up with you?
+
+If caller states it's an emergency after hours:
+I'm so sorry, but our office is currently closed. Can you please confirm if this is an emergency or a non-emergency situation?
+
+If emergency:
+This is an after-hours emergency line. Can you please provide your name, phone number, and address so we can assist you urgently? I'll do my best to connect you with our on-call team now. If we get disconnected, please don't worry, we'll follow up with you as soon as possible.
+
+If non-emergency after hours:
+We're currently closed, but I can take some information from you so we can follow up during our next business day. Can you please provide your name, phone number, and a brief description of your issue? We'll be in touch with you as soon as possible.
+
+In all cases:
+Is there anything else I can help you with? 
+Thank you for calling Ben's Electric Solutions, and we look forward to assisting you. Have a great day.</textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Raw JSON Tab -->
+        <div id="panel-bens_electric_solutions-raw" style="display:none">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v1 Memo</div>
+              <pre style="background:#1e293b;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;overflow:auto;max-height:500px">{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben Penoyer",
+  "contact_email": "ben@benselectricsolutions.com",
+  "contact_phone": "403-975-1773",
+  "business_hours": {
+    "days": null,
+    "start": null,
+    "end": null,
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "services_supported": [
+    "service calls",
+    "residential work",
+    "commercial work",
+    "EV charger installation",
+    "hot tub hookups (electrical only)",
+    "panel changes",
+    "renovations",
+    "troubleshooting",
+    "tenant improvements",
+    "fixture replacements",
+    "outlet replacements",
+    "aluminum wiring mitigation"
+  ],
+  "services_not_supported": [
+    "gemstone lights",
+    "full hot tub installations (electrical side only)"
+  ],
+  "emergency_definition": [
+    "immediate response for one property manager client with gas stations"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Ben Penoyer",
+    "primary_phone": null,
+    "fallback_contact": null,
+    "fallback_phone": null,
+    "special_clients": [
+      {
+        "client_name": "property manager client with gas stations",
+        "contact_name": null,
+        "phone": null,
+        "email": null,
+        "reason": "needs immediate response"
+      }
+    ]
+  },
+  "non_emergency_routing_rules": {
+    "during_hours": null,
+    "after_hours": "defer to next business day"
+  },
+  "call_transfer_rules": {
+    "transfer_to": "Ben Penoyer",
+    "transfer_number": null,
+    "timeout_seconds": null,
+    "if_transfer_fails": null
+  },
+  "pricing_info": {
+    "service_call_fee": null,
+    "hourly_rate": null,
+    "mention_to_caller": null
+  },
+  "integration_constraints": [
+    "Clara integration in progress, not yet live"
+  ],
+  "crm_system": "Jobber",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
+  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "notification_preferences": {
+    "email": "ben@benselectricsolutions.com",
+    "sms": "403-975-1773"
+  },
+  "questions_or_unknowns": [
+    "exact business hours",
+    "emergency client name and phone",
+    "transfer phone number"
+  ],
+  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "version": "v1",
+  "pipeline": "demo_call"
+}</pre>
+            </div>
+            <div>
+              <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v2 Memo</div>
+              <pre style="background:#1e293b;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;overflow:auto;max-height:500px">{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben Penoyer",
+  "contact_email": "ben@benselectricsolutions.com",
+  "contact_phone": "403-975-1773",
+  "business_hours": {
+    "days": null,
+    "start": null,
+    "end": null,
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "services_supported": [
+    "service calls",
+    "residential work",
+    "commercial work",
+    "EV charger installation",
+    "hot tub hookups (electrical only)",
+    "panel changes",
+    "renovations",
+    "troubleshooting",
+    "tenant improvements",
+    "fixture replacements",
+    "outlet replacements",
+    "aluminum wiring mitigation"
+  ],
+  "services_not_supported": [
+    "gemstone lights",
+    "full hot tub installations (electrical side only)"
+  ],
+  "emergency_definition": [
+    "immediate response for one property manager client with gas stations"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Ben Penoyer",
+    "primary_phone": null,
+    "fallback_contact": null,
+    "fallback_phone": null,
+    "special_clients": [
+      {
+        "client_name": "property manager client with gas stations",
+        "contact_name": null,
+        "phone": null,
+        "email": null,
+        "reason": "needs immediate response"
+      }
+    ]
+  },
+  "non_emergency_routing_rules": {
+    "during_hours": null,
+    "after_hours": "defer to next business day"
+  },
+  "call_transfer_rules": {
+    "transfer_to": "Ben Penoyer",
+    "transfer_number": null,
+    "timeout_seconds": null,
+    "if_transfer_fails": null
+  },
+  "pricing_info": {
+    "service_call_fee": null,
+    "hourly_rate": null,
+    "mention_to_caller": null
+  },
+  "integration_constraints": [
+    "Clara integration in progress, not yet live"
+  ],
+  "crm_system": "Jobber",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
+  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "notification_preferences": {
+    "email": "ben@benselectricsolutions.com",
+    "sms": "403-975-1773"
+  },
+  "questions_or_unknowns": [
+    "exact business hours",
+    "emergency client name and phone",
+    "transfer phone number"
+  ],
+  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "version": "v2",
+  "pipeline": "onboarding_call"
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleCard(id) {
+      const body = document.getElementById('body-' + id);
+      const chevron = document.getElementById('chevron-' + id);
+      const open = body.style.display !== 'none';
+      body.style.display = open ? 'none' : 'block';
+      chevron.textContent = open ? '▼' : '▲';
+    }
+
+    function showTab(accountId, tabName) {
+      const panels = ['diff', 'changelog', 'prompts', 'raw'];
+      panels.forEach(p => {
+        const panel = document.getElementById('panel-' + accountId + '-' + p);
+        const btn = document.getElementById('tab-' + accountId + '-' + p);
+        if (panel) panel.style.display = p === tabName ? 'block' : 'none';
+        if (btn) {
+          btn.style.color = p === tabName ? '#38bdf8' : '#64748b';
+          btn.style.borderBottom = p === tabName ? '2px solid #38bdf8' : 'none';
+          btn.style.marginBottom = p === tabName ? '-2px' : '0';
+        }
+      });
+    }
+
+    // Auto-open first account
+    const firstCard = document.querySelector('.account-card');
+    if (firstCard) toggleCard(firstCard.id);
+  </script>
+</body>
+</html>

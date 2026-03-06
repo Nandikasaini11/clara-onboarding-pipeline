@@ -1,0 +1,63 @@
+Ben Penoyer - Demo Call Transcript
+Company: Ben's Electric Solutions
+Date: January 8, 2026
+
+PARTICIPANTS:
+- Bharat (Clara Sales)
+- Nick (Clara Sales)
+- Ben Penoyer (Owner)
+
+BUSINESS BACKGROUND:
+Ben has been an electrician for 30 years, running his own business for 8 years.
+Business name: Ben's Electric Solutions
+Location: Calgary, Alberta, Canada (SE Calgary area)
+Phone: 403-975-1773
+Email: ben@benselectricsolutions.com
+Currently sole proprietor, planning to incorporate in 2026.
+
+TEAM:
+- 3 company vans
+- 2 subcontractors for overflow
+- Adding operations manager named Greg
+
+SERVICES:
+Handles: service calls, residential work, commercial work, EV charger installation,
+hot tub hookups (electrical only), panel changes, renovations, troubleshooting,
+tenant improvements, fixture replacements, outlet replacements, aluminum wiring mitigation.
+Does NOT do: gemstone lights, full hot tub installations (electrical side only).
+
+CRM: Jobber (Clara integration in progress, not yet live)
+
+CALL VOLUME:
+Approximately 20-50 calls per week.
+
+BUSINESS HOURS:
+Not explicitly confirmed. Mentioned scheduling appointments after 8am.
+Timezone: Calgary, Alberta = Mountain Time
+
+CALL HANDLING:
+- Ben currently handles all calls himself
+- Wants Clara to answer most business calls 24/7
+- Clara should filter spam and sales calls
+- After calls: wants email and SMS notification
+
+AFTER HOURS:
+- Ben personally on call after hours
+- Does NOT do general emergency calls after hours
+- EXCEPTION: One property manager client with gas stations needs immediate response
+- All other after hours non-emergency: defer to next business day
+
+CALL TRANSFER:
+- Clara can transfer calls to Ben
+- Getting second phone for personal use soon
+- Android phone - can set call forwarding if not answered
+
+PLAN:
+- $249/month starter plan
+- 500 minutes/month
+- 3 month trial
+
+QUESTIONS STILL UNKNOWN:
+- Exact business hours not confirmed
+- Emergency client name and phone not provided yet
+- Transfer phone number pending second phone setup

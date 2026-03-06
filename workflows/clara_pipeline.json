@@ -1,0 +1,68 @@
+{
+  "name": "Clara Onboarding Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "node-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const account = $input.first().json.account || 'bens_electric';\nconst mode = $input.first().json.mode || 'full';\nreturn [{ json: { account, mode } }];"
+      },
+      "id": "node-config",
+      "name": "Set Account Config",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const { execSync } = require('child_process');\nconst account = $input.first().json.account;\nconst mode = $input.first().json.mode;\nlet output = '';\ntry {\n  output = execSync(\n    `cd /data/pipeline && source venv/bin/activate && python scripts/run_pipeline.py --mode ${mode} --account ${account} 2>&1`,\n    { shell: '/bin/bash', timeout: 300000 }\n  ).toString();\n} catch (e) {\n  output = e.stdout ? e.stdout.toString() : e.message;\n}\nreturn [{ json: { account, mode, output } }];"
+      },
+      "id": "node-pipeline",
+      "name": "Run Pipeline (A+B)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const output = $input.first().json.output || '';\nconst hasError = output.includes('Pipeline failed') || output.includes('ERROR');\nconst lines = output.split('\\n').filter(l => l.includes('✅') || l.includes('ERROR') || l.includes('Pipeline complete'));\nreturn [{ json: { success: !hasError, summary: lines.join('\\n'), full_output: output } }];"
+      },
+      "id": "node-parse",
+      "name": "Parse Output",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const { execSync } = require('child_process');\nlet output = '';\ntry {\n  output = execSync(\n    'cd /data/pipeline && source venv/bin/activate && python scripts/run_pipeline.py --mode batch 2>&1',\n    { shell: '/bin/bash', timeout: 600000 }\n  ).toString();\n} catch (e) {\n  output = e.stdout ? e.stdout.toString() : e.message;\n}\nconst lines = output.split('\\n').filter(l => l.includes('✅') || l.includes('ERROR') || l.includes('Pipeline'));\nreturn [{ json: { success: !output.includes('ERROR'), summary: lines.join('\\n'), full_output: output } }];"
+      },
+      "id": "node-batch",
+      "name": "Run Batch (All Accounts)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 500]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [[{ "node": "Set Account Config", "type": "main", "index": 0 }]]
+    },
+    "Set Account Config": {
+      "main": [[{ "node": "Run Pipeline (A+B)", "type": "main", "index": 0 }]]
+    },
+    "Run Pipeline (A+B)": {
+      "main": [[{ "node": "Parse Output", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": {
+    "description": "Clara Onboarding Pipeline — runs demo + onboarding transcripts through Python scripts to generate Retell agent specs. Pipeline A produces v1, Pipeline B produces v2 + changelog."
+  }
+}

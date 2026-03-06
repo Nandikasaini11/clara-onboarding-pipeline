@@ -1,0 +1,83 @@
+{
+  "account_id": "bens_electric_solutions",
+  "company_name": "Ben's Electric Solutions",
+  "contact_name": "Ben Penoyer",
+  "contact_email": "ben@benselectricsolutions.com",
+  "contact_phone": "403-975-1773",
+  "business_hours": {
+    "days": null,
+    "start": null,
+    "end": null,
+    "timezone": "America/Edmonton"
+  },
+  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "services_supported": [
+    "service calls",
+    "residential work",
+    "commercial work",
+    "EV charger installation",
+    "hot tub hookups (electrical only)",
+    "panel changes",
+    "renovations",
+    "troubleshooting",
+    "tenant improvements",
+    "fixture replacements",
+    "outlet replacements",
+    "aluminum wiring mitigation"
+  ],
+  "services_not_supported": [
+    "gemstone lights",
+    "full hot tub installations (electrical side only)"
+  ],
+  "emergency_definition": [
+    "immediate response for one property manager client with gas stations"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": "Ben Penoyer",
+    "primary_phone": null,
+    "fallback_contact": null,
+    "fallback_phone": null,
+    "special_clients": [
+      {
+        "client_name": "property manager client with gas stations",
+        "contact_name": null,
+        "phone": null,
+        "email": null,
+        "reason": "needs immediate response"
+      }
+    ]
+  },
+  "non_emergency_routing_rules": {
+    "during_hours": null,
+    "after_hours": "defer to next business day"
+  },
+  "call_transfer_rules": {
+    "transfer_to": "Ben Penoyer",
+    "transfer_number": null,
+    "timeout_seconds": null,
+    "if_transfer_fails": null
+  },
+  "pricing_info": {
+    "service_call_fee": null,
+    "hourly_rate": null,
+    "mention_to_caller": null
+  },
+  "integration_constraints": [
+    "Clara integration in progress, not yet live"
+  ],
+  "crm_system": "Jobber",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
+  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "notification_preferences": {
+    "email": "ben@benselectricsolutions.com",
+    "sms": "403-975-1773"
+  },
+  "questions_or_unknowns": [
+    "exact business hours",
+    "emergency client name and phone",
+    "transfer phone number"
+  ],
+  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "version": "v1",
+  "pipeline": "demo_call"
+}
