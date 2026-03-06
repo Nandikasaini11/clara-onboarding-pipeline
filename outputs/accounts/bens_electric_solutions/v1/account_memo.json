@@ -10,7 +10,7 @@
     "end": null,
     "timezone": "America/Edmonton"
   },
-  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "office_address": "SE Calgary area",
   "services_supported": [
     "service calls",
     "residential work",
@@ -48,11 +48,11 @@
     ]
   },
   "non_emergency_routing_rules": {
-    "during_hours": null,
+    "during_hours": "Clara answers most business calls",
     "after_hours": "defer to next business day"
   },
   "call_transfer_rules": {
-    "transfer_to": "Ben Penoyer",
+    "transfer_to": "Ben",
     "transfer_number": null,
     "timeout_seconds": null,
     "if_transfer_fails": null
@@ -63,11 +63,11 @@
     "mention_to_caller": null
   },
   "integration_constraints": [
-    "Clara integration in progress, not yet live"
+    "Clara integration with Jobber in progress"
   ],
   "crm_system": "Jobber",
-  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
-  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one specific property manager client",
+  "office_hours_flow_summary": "Clara answers most business calls during business hours",
   "notification_preferences": {
     "email": "ben@benselectricsolutions.com",
     "sms": "403-975-1773"
@@ -77,7 +77,7 @@
     "emergency client name and phone",
     "transfer phone number"
   ],
-  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "notes": "Ben is planning to incorporate in 2026, currently sole proprietor",
   "version": "v1",
   "pipeline": "demo_call"
 }

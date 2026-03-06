@@ -1,0 +1,114 @@
+Ben's Electric Solutions - Onboarding Call Transcript
+Date: January 14, 2026
+
+PARTICIPANTS:
+- Bharat (Clara Sales)
+- Pavan (Clara Onboarding)
+- Ben Penoyer (Owner, Ben's Electric Solutions)
+
+---
+
+0:04 - Just give me a second. We'll let Ben in. Okay. So, Naven's
+0:34 - I'll let him in.
+0:37 - Yes, we're good. All right, letting him in in three, two, one. And Ben is in.
+0:52 - Hey, Ben. Good afternoon.
+0:57 - oh, oh, oh, wait. Oh, hey. Hi. Good afternoon.
+1:00 - Hey, Ben. How are you?
+1:03 - I'm doing well. How are you?
+1:04 - Very well. Thank you so much for asking. Really, really excited to kick things off for you and yeah, I mean, how have things been since the last time we spoke?
+1:15 - Good. Busy.
+1:16 - Busy. That's good.
+1:18 - Scrambling around for sure. So, it's been fun. Um, yeah, I just signed the docusign.
+1:26 - Oh, okay.
+1:26 - And it did look like it said like a 12-month term and I think we were talking about three months to start.
+1:32 - Correct. So, what it means there is that after the 3 months, if you decide to continue, which I'm sure you will, the price will stay the same. So, that's what that 12 month term means.
+1:45 - Perfect.
+2:00 - I just wanted to introduce the new face that you can probably see on your screen. That's Pavan.
+2:06 - Hey Ben.
+2:10 - I wanted to get somebody who understands things in and out and turns out Pavan's the one who started the whole journey of Clara Answers. So he's somebody who's very deeply knitted into this program, this solution. So he'll match your pace, understand your expectations and then present the solution to you.
+2:40 - Okay, sounds good.
+2:47 - Thank you so much, Bharat. I mean super excited to get you started, Ben, and got all the context of your business. What you're trying to solve with the AI answering solution. Got all the context from Bharat in the way you guys operate today. With that information, we already have the base variant of the agent configured. Just a couple of details I wanted to clarify so that we can complete that configuration and make the agent available for your testing today itself. That'll be the target. After this call I'll share the details with you by making those final configurations and then post that we can probably set up another call on Friday if you have some time because you get this one day to really test and run some test calls, see if you'd want anything changed.
+4:02 - And then we can have the agent take live calls this weekend.
+4:11 - So firstly, to get an understanding we'll divide the conversation into during office hours and after hours just to get the behavior that we'd want to have for the agent.
+4:25 - So for during office hours, is it only you who takes all the incoming calls from customers or is there anyone else as well?
+4:32 - No, right now it's just me.
+4:36 - We have some steady contractors and they have the phone numbers for some of my team so they can talk directly for the guys in the field. But generally what I need this for is the new clients, the small jobs, the service calls, people that call every day that we don't have an already working relationship with. So yeah, it's me that takes those calls.
+4:59 - Okay, makes sense. So when Clara will be set up, the forwarding will be set up from your main business line to Clara. So what I understand from Bharat is you only have one number and that is your personal number that is your business line. Do you by any chance happen to have a second number?
+5:24 - I do. I've got another phone with a phone line that I'm going to use for personal.
+5:31 - Oh, that's perfect.
+5:32 - Yeah, I just have to get it going and tell all my contacts my new number.
+5:39 - The way we can set it up is on your phone you can set up the call forwarding in a way where if you do not answer the call or if you decline the call then we can forward the calls to Clara. So in that way we can start off like that until you have the second number up and running. Once the second number is up, then we can have Clara be the first point of contact and then if someone wants to talk to you then we can transfer it to the second number.
+6:33 - Oh, I was actually going to ask that today. So Clara can transfer if somebody really needs to talk to me, Clara can transfer that call.
+6:39 - Yes, that's where we'll need that second number. So for office hours that is one thing. And then for anyone who's calling to probably schedule an appointment or is inquiring about a quote, do you have any minimum like a visit fee that you charge if you have to ever give out an estimate?
+7:18 - Yeah, our structure is set up like for service calls. We do have a service call fee which is $115. That's a call out, which is what gets us to the job site. And then our hourly charge is in half hour increments after that at the hourly rate $98 an hour for a residential.
+7:38 - Oh, okay. Is it 98 or 90?
+7:41 - 98.
+7:42 - Okay, cool. Perfect.
+7:43 - Per hour, which for a half hour is going to be of course $49.
+7:50 - Cool. And then for the initial $115, does that cover for the first 1 hour or anything like that?
+7:59 - No that's just the call out to get to site.
+8:06 - So basically it's $150 for the first half hour.
+8:11 - Oh okay. Yeah that's right. For the first half hour it's the initial call out fee and then every half hour increment from there.
+8:17 - Perfect. Makes sense. And do you want Clara to mention that on the call or shall we start off with not mentioning and you want to take that call subjectively?
+8:30 - Most of the time I've definitely learned that people need to know about that before we book the job. So when people ask I do want Clara to be able to mention that.
+8:45 - Only if they ask we'll mention but we'll not make it a point to mention on every call.
+8:49 - I think so. Yeah.
+[Ben steps away briefly to handle a mobile tire repair - 2 minute pause]
+12:29 - No problem at all. So we were talking about service call fee and we'll only include that information when people ask if there is a minimum fee or anything of that nature.
+12:50 - Cool. And then for everything else I think everything else is clear from the website already so we'll start off there but we can make changes any day as the calls come in.
+13:17 - So that was one. The other one is we can send out a notification whenever there's a new call. Do you have a preferred email address and a phone number so that we can have the email and SMS send out?
+13:31 - Yeah. Um, probably the best one. info@benselectricsolutionsteam.com.
+13:38 - Okay. So just so that I don't get the spelling wrong here, will it be possible to drop that in the chat?
+13:45 - Yeah, sure. It's basically the same as my email address, it's the same just info instead of Ben.
+13:57 - Cool. And then the number on which you - so we'll send the post call SMS as well saying hey there's a new call.
+14:16 - Oh yeah I was going to ask about that too. So we'll have both the email and text message set up.
+14:24 - Yeah. And if people are text messaging me on this phone, that's not going to interfere. I'll get those text messages right away.
+14:38 - So your phone the main line - only the incoming calls are getting forwarded to Clara, but everything else - you can make outbound calls using your number, you can text back and forth, all of that is still pretty much the same.
+14:57 - Exactly. Okay.
+15:04 - So that is with the office hours. But coming to after hours Ben, do you do any kind of dispatch for after hours?
+15:09 - No, we don't do emergency calls. Except for our existing builders and I've got one property manager that sometimes they've got gas stations that are running 24/7. So short answer is no but yes for one particular company.
+15:31 - Okay. So if you have that one particular company, if you can help me with the details of that company, what we can do is if someone from that property calls for an emergency after hours then we can patch it through.
+15:51 - Oh okay. So you can actually select one number that's allowed to get patched through.
+15:56 - Yeah, we can use that number or even if you give me the context of the property because you don't know who will be calling from that property, right? So if you can just give me the details - customer name, address, if you have that handy, you can drop that in the chat.
+16:11 - Yeah. So just the details, customer name, property name, their address, primary contact.
+16:18 - It's all right here in my phone. Give me one moment. Shelly. Okay, I'll put it in the chat. It's weird. It's a property manager, but they also do a lot of pressure washing and landscaping. So the company is actually called G&M Pressure Washing, but they're property management. I think they can use Clara as well.
+[Ben drops in chat: G&M Pressure Washing, Shelley Manley, 403-870-8494, gm_pressurewash@yahoo.ca]
+17:29 - Yeah. Any information that you already have so that when they call, if they mention hey I'm Shelley or this is the number, or if someone else is calling and they say hey this is from G&M Pressure Wash.
+18:03 - So G&M is the property management company but the properties - is it a specific property under them for which they would call for emergencies or is it their facility itself?
+18:18 - No, it's properties that they manage. It's gas stations. So we do work for them. They manage Chevron and Esso.
+18:31 - Okay. So when they call, do they give you the gas station details?
+18:38 - Yes. Yeah. She'll normally message me or tell me the details and she'll send me a text message as well. So she generally will give all of that information. Because yeah, there's several properties about 20 gas stations around the city that we work in.
+19:03 - Yeah. You probably have to just let her know, hey, I'm trying this new answering service out. So she can just call in and drop all the context and the call will be patched through right to me.
+19:15 - Sure.
+19:24 - Cool. So that covers the after hours as well because there's only one customer.
+19:27 - Yeah, there's really only the one customer. For everyone else we'll just have it as we'll get back to you the next business day.
+19:37 - And the working hours are Monday to Friday. Shall we take directly from the website? I think it's Monday to Friday and then...
+19:45 - Yeah Monday to Friday. I think what the website says is 8 to 4:30.
+19:49 - Yeah, basically 8:30 to 5 is kind of what we work but yeah.
+19:54 - Okay perfect. We'll use that information. Again like I said we're starting from there but if you want to make any changes we can always adjust.
+20:02 - Cool.
+20:07 - That was pretty much all the information that I needed because the rest of the information we're already using your website to have the agent trained on it. So this should already help us complete the configuration and send the details over to you.
+20:22 - So I'll send a link to the dashboard where you can see all the calls and then the number.
+21:04 - So for Friday, do you have a time in mind Ben where we can connect again?
+22:11 - I've got a meeting already, a lunch meeting from noon till 1 on Friday. How much time do you think we need?
+22:14 - Less than half an hour. Probably 15-20 minutes.
+22:48 - Let's do it in the afternoon. I think that'd be a little better if you've got some time around 2:00.
+22:54 - Okay, that's fine. We can schedule it for 2:00 on Friday.
+23:07 - Ideally once after we meet on Friday, we can have the setting already. We can form the main line forwarding. Once you put it in front of the customer, you'll see how they're receiving it and you'll already see a lot of time given back to yourself with not having to answer all the spam calls.
+23:32 - Yeah. So at um okay. So once we go live, it's going to answer the calls. We can configure it so it answers the calls if I don't.
+23:36 - Yeah. So that's a setting that we can configure.
+23:43 - Do you think the second number will be up by Friday Ben?
+23:46 - Yeah, that'll be ideal where we can set it up so we can forward all the calls from mainline and then if someone wants to talk to you, we can patch them through.
+25:11 - That'd be great. I like it.
+25:15 - Cool. Then yeah just watch out for my email. I'll drop the details of the agent, the number which you can dial to talk to the agent. Nothing is live yet so you can directly call that number, have a conversation, see how the agent responds and see the post call workflow in that way as well.
+25:31 - Yeah fantastic. Thank you so much for your time Ben.
+25:41 - Thank you very much. Yeah, thanks.
+
+---
+
+KEY INFO FROM CHAT DURING CALL:
+- Notification email: info@benselectricsolutionsteam.com
+- Emergency client: G&M Pressure Washing
+- Emergency contact: Shelley Manley
+- Emergency phone: 403-870-8494
+- Emergency email: gm_pressurewash@yahoo.ca

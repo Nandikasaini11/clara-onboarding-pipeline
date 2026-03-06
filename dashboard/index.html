@@ -113,7 +113,7 @@
         <div style="display:flex;gap:8px;align-items:center">
           <span style="background:#22c55e;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v1 ✅</span>
           <span style="background:#22c55e;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">v2 ✅</span>
-          
+          <span style="background:#3b82f6;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">9 changes</span>
         </div>
         <span class="chevron" id="chevron-bens_electric_solutions" style="color:#64748b;font-size:18px">▼</span>
       </div>
@@ -148,11 +148,11 @@
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ after_hours_flow_summary</td>
-              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations</span></td>
-              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one specific property manager client</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is personally on call after hours, but only for emergency calls from one specific property manager client</span></td>
             </tr>
-            <tr style="background:transparent;border-bottom:1px solid #334155">
-              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ business_hours</td>
+            <tr style="background:#1e3a2f;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">🟡 business_hours</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
   "days": null,
   "start": null,
@@ -160,22 +160,22 @@
   "timezone": "America/Edmonton"
 }</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "days": null,
-  "start": null,
-  "end": null,
+  "days": "Monday to Friday",
+  "start": "8:30",
+  "end": "5:00",
   "timezone": "America/Edmonton"
 }</pre></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ call_transfer_rules</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "transfer_to": "Ben Penoyer",
+  "transfer_to": "Ben",
   "transfer_number": null,
   "timeout_seconds": null,
   "if_transfer_fails": null
 }</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "transfer_to": "Ben Penoyer",
+  "transfer_to": "Ben",
   "transfer_number": null,
   "timeout_seconds": null,
   "if_transfer_fails": null
@@ -215,8 +215,8 @@
   "immediate response for one property manager client with gas stations"
 ]</pre></td>
             </tr>
-            <tr style="background:transparent;border-bottom:1px solid #334155">
-              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ emergency_routing_rules</td>
+            <tr style="background:#1e3a2f;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">🟡 emergency_routing_rules</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
   "primary_contact": "Ben Penoyer",
   "primary_phone": null,
@@ -239,10 +239,10 @@
   "fallback_phone": null,
   "special_clients": [
     {
-      "client_name": "property manager client with gas stations",
-      "contact_name": null,
-      "phone": null,
-      "email": null,
+      "client_name": "G&M Pressure Washing",
+      "contact_name": "Shelley Manley",
+      "phone": "403-870-8494",
+      "email": "gm_pressurewash@yahoo.ca",
       "reason": "needs immediate response"
     }
   ]
@@ -251,73 +251,71 @@
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ integration_constraints</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
-  "Clara integration in progress, not yet live"
+  "Clara integration with Jobber in progress"
 ]</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
-  "Clara integration in progress, not yet live"
+  "Clara integration with Jobber in progress"
 ]</pre></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ non_emergency_routing_rules</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "during_hours": null,
+  "during_hours": "Clara answers most business calls",
   "after_hours": "defer to next business day"
 }</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "during_hours": null,
+  "during_hours": "Clara answers most business calls",
   "after_hours": "defer to next business day"
 }</pre></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ notes</td>
-              <td style="padding:8px 12px;font-size:13px"><span>Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.</span></td>
-              <td style="padding:8px 12px;font-size:13px"><span>Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is planning to incorporate in 2026, currently sole proprietor</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Ben is planning to incorporate in 2026, currently sole proprietor</span></td>
             </tr>
-            <tr style="background:transparent;border-bottom:1px solid #334155">
-              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ notification_preferences</td>
+            <tr style="background:#1e3a2f;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">🟡 notification_preferences</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
   "email": "ben@benselectricsolutions.com",
   "sms": "403-975-1773"
 }</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "email": "ben@benselectricsolutions.com",
+  "email": "info@benselectricsolutionsteam.com",
   "sms": "403-975-1773"
 }</pre></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ office_address</td>
-              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area, Calgary, Alberta, Canada</span></td>
-              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area, Calgary, Alberta, Canada</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>SE Calgary area</span></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
               <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ office_hours_flow_summary</td>
-              <td style="padding:8px 12px;font-size:13px"><span>Clara will answer most business calls during business hours</span></td>
-              <td style="padding:8px 12px;font-size:13px"><span>Clara will answer most business calls during business hours</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Clara answers most business calls during business hours</span></td>
+              <td style="padding:8px 12px;font-size:13px"><span>Clara answers most business calls during business hours</span></td>
             </tr>
-            <tr style="background:transparent;border-bottom:1px solid #334155">
-              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ pricing_info</td>
+            <tr style="background:#1e3a2f;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">🟡 pricing_info</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
   "service_call_fee": null,
   "hourly_rate": null,
   "mention_to_caller": null
 }</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">{
-  "service_call_fee": null,
-  "hourly_rate": null,
-  "mention_to_caller": null
+  "service_call_fee": "$115",
+  "hourly_rate": "$98",
+  "mention_to_caller": "yes, if asked"
 }</pre></td>
             </tr>
-            <tr style="background:transparent;border-bottom:1px solid #334155">
-              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">⚪ questions_or_unknowns</td>
+            <tr style="background:#1e3a2f;border-bottom:1px solid #334155">
+              <td style="padding:8px 12px;font-weight:500;color:#cbd5e1;white-space:nowrap">🟡 questions_or_unknowns</td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
   "exact business hours",
   "emergency client name and phone",
   "transfer phone number"
 ]</pre></td>
               <td style="padding:8px 12px;font-size:13px"><pre style="background:#1e293b;color:#e2e8f0;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:200px">[
-  "exact business hours",
-  "emergency client name and phone",
-  "transfer phone number"
+  "exact transfer phone number"
 ]</pre></td>
             </tr>
             <tr style="background:transparent;border-bottom:1px solid #334155">
@@ -368,7 +366,7 @@
         <!-- Changelog Tab -->
         <div id="panel-bens_electric_solutions-changelog" style="display:none">
           
-          <p style="color:#94a3b8;margin-bottom:12px">Generated: 2026-03-05T18:49:42.061258 · 0 total changes</p>
+          <p style="color:#94a3b8;margin-bottom:12px">Generated: 2026-03-06T09:58:22.144209 · 9 total changes</p>
           <table style="width:100%;border-collapse:collapse">
             <thead>
               <tr style="border-bottom:2px solid #334155">
@@ -379,7 +377,70 @@
                 <th style="text-align:left;padding:8px 12px;color:#94a3b8">After</th>
               </tr>
             </thead>
-            <tbody></tbody>
+            <tbody>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">business_hours.days</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">Monday to Friday</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">business_hours.start</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">8:30</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">business_hours.end</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">5:00</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">questions_or_unknowns</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">['exact business hours', 'emergency client name and phone', 'transfer phone number']</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">['exact transfer phone number']</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">pricing_info.hourly_rate</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">$98</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">pricing_info.mention_to_caller</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">yes, if asked</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">pricing_info.service_call_fee</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">None</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">$115</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">emergency_routing_rules.special_clients</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">[{'client_name': 'property manager client with gas stations', 'contact_name': None, 'phone': None, 'email': None, 'reason': 'needs immediate response'}]</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">[{'client_name': 'G&M Pressure Washing', 'contact_name': 'Shelley Manley', 'phone': '403-870-8494', 'email': 'gm_pressurewash@yahoo.ca', 'reason': 'needs immediate response'}]</td>
+            </tr>
+            <tr style="border-bottom:1px solid #334155">
+              <td style="padding:8px 12px">🟡 <span style="background:#eab308;color:#fff;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600">updated</span></td>
+              <td style="padding:8px 12px;color:#94a3b8;font-family:monospace;font-size:13px">notification_preferences.email</td>
+              <td style="padding:8px 12px;font-size:12px;color:#94a3b8">Updated based on confirmation in onboarding call</td>
+              <td style="padding:8px 12px;font-size:12px"><del style="color:#ef4444">ben@benselectricsolutions.com</del></td>
+              <td style="padding:8px 12px;font-size:12px;color:#22c55e">info@benselectricsolutionsteam.com</td>
+            </tr></tbody>
           </table>
         </div>
 
@@ -388,64 +449,84 @@
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
             <div>
               <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v1 System Prompt</div>
-              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Welcome to Ben's Electric Solutions. How can I assist you today?
+              <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Thank you for calling Ben's Electric Solutions. How can I assist you today?
 
-Please tell me the purpose of your call.
+(Pause for response)
 
-May I have your name and phone number, please?
+I'd like to get a little more information to direct your call. Could you please tell me your name and phone number?
 
-Based on your reason for calling, I'll do my best to direct you to the right person. 
+(Pause for response)
 
-If transfer fails: I apologize for the inconvenience. Can you please confirm your name, phone number, and a brief description of your issue? I assure you that we will follow up with you as soon as possible.
+Based on your reason for calling, I'm going to try to connect you with the right person. If the transfer is unsuccessful, I apologize, and I'll make sure to collect the necessary details so we can follow up with you.
 
-Is there anything else I can help you with?
+(Pause for transfer attempt)
+
+If we're unable to connect you immediately, I'll make sure to take down your information, and we'll get back to you as soon as possible. Is there anything else I can help you with today?
+
+(Pause for response)
 
 Thank you for calling Ben's Electric Solutions. Have a great day.
 
-After hours greeting: 
-Welcome to Ben's Electric Solutions. We are currently after hours. How can I assist you?
+---
 
-Please tell me the purpose of your call.
+After hours greeting:
+Thank you for calling Ben's Electric Solutions. We're currently after hours. How can I assist you?
 
-Is this an emergency or a non-emergency issue?
+(Pause for response)
 
-If emergency: Can you please confirm your name, phone number, and address? I'll attempt to transfer you to our on-call expert. If the transfer is unsuccessful, I apologize and assure you that we will follow up with you urgently.
+Is this an emergency or a non-emergency situation?
 
-If non-emergency: Can you please provide your name, phone number, and a brief description of your issue? We will follow up with you on the next business day.
+(Pause for response)
 
-Is there anything else I can help you with?
+If emergency: We're going to try to connect you with Ben immediately. Could you please confirm your name, phone number, and address?
 
-Thank you for calling Ben's Electric Solutions. Have a great day.</textarea>
+(Pause for response)
+
+I'm going to attempt to transfer you to Ben now. If the transfer is unsuccessful, I apologize, and we'll get back to you as soon as possible.
+
+(Pause for transfer attempt)
+
+If non-emergency: We'll make sure to follow up with you on the next business day. Could you please tell me your name, phone number, and a brief description of your inquiry?
+
+(Pause for response)
+
+We'll make sure to get back to you during our business hours. Is there anything else I can help you with today?
+
+(Pause for response)
+
+Thank you for calling Ben's Electric Solutions. We'll talk to you soon.</textarea>
             </div>
             <div>
               <div style="font-weight:600;color:#94a3b8;margin-bottom:8px">v2 System Prompt</div>
               <textarea readonly style="width:100%;height:400px;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:12px;font-size:12px;font-family:monospace;resize:vertical">Thank you for calling Ben's Electric Solutions. How can I assist you today?
 
-(Please wait for caller response)
+(Please respond, and I'll guide you through our process.)
 
-If caller states they have a general inquiry or need service:
-May I please have your name and phone number so I can assist you further? 
-(After collecting caller name and phone number)
-I'm going to try to connect you with our team now. Please hold for just a moment.
+If the caller's purpose is related to a service or issue that requires attention during business hours:
 
-(On successful transfer) 
-You're being connected now. Is there anything else I can help you with before I go?
+You've reached us during our business hours, which are Monday to Friday from 8:30 to 5:00. To ensure I direct your call correctly, could you please tell me your name and phone number?
 
-(On failed transfer) 
-I apologize, but it looks like we're having some trouble connecting you right now. Can you please confirm your name, phone number, and a brief description of your issue so we can follow up with you?
+(Pause for response)
 
-If caller states it's an emergency after hours:
-I'm so sorry, but our office is currently closed. Can you please confirm if this is an emergency or a non-emergency situation?
+I'll do my best to connect you with the right person. If the transfer is unsuccessful, I apologize for the inconvenience and will make sure to collect your details to have someone follow up with you as soon as possible.
 
-If emergency:
-This is an after-hours emergency line. Can you please provide your name, phone number, and address so we can assist you urgently? I'll do my best to connect you with our on-call team now. If we get disconnected, please don't worry, we'll follow up with you as soon as possible.
+If the caller's purpose is related to an emergency or non-emergency outside of business hours:
 
-If non-emergency after hours:
-We're currently closed, but I can take some information from you so we can follow up during our next business day. Can you please provide your name, phone number, and a brief description of your issue? We'll be in touch with you as soon as possible.
+You've reached Ben's Electric Solutions after our regular business hours. We're here to help with urgent matters. Is your reason for calling an emergency or a non-emergency?
+
+If the caller responds with an emergency:
+
+I'm going to do my best to get you the help you need right away. Could you please provide me with your name, phone number, and address? I'll attempt to transfer you to our on-call specialist.
+
+If the transfer is unsuccessful, I apologize, and I want to assure you that we'll follow up on this urgently.
+
+If the caller responds with a non-emergency:
+
+I'd be happy to take some information from you, and we'll be in touch the next business day. Could you please provide me with your name, phone number, and a brief description of your inquiry?
 
 In all cases:
-Is there anything else I can help you with? 
-Thank you for calling Ben's Electric Solutions, and we look forward to assisting you. Have a great day.</textarea>
+
+Is there anything else I can help you with today? Thank you for choosing Ben's Electric Solutions, and we look forward to assisting you further. Have a great day.</textarea>
             </div>
           </div>
         </div>
@@ -467,7 +548,7 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
     "end": null,
     "timezone": "America/Edmonton"
   },
-  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "office_address": "SE Calgary area",
   "services_supported": [
     "service calls",
     "residential work",
@@ -505,11 +586,11 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
     ]
   },
   "non_emergency_routing_rules": {
-    "during_hours": null,
+    "during_hours": "Clara answers most business calls",
     "after_hours": "defer to next business day"
   },
   "call_transfer_rules": {
-    "transfer_to": "Ben Penoyer",
+    "transfer_to": "Ben",
     "transfer_number": null,
     "timeout_seconds": null,
     "if_transfer_fails": null
@@ -520,11 +601,11 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
     "mention_to_caller": null
   },
   "integration_constraints": [
-    "Clara integration in progress, not yet live"
+    "Clara integration with Jobber in progress"
   ],
   "crm_system": "Jobber",
-  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
-  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one specific property manager client",
+  "office_hours_flow_summary": "Clara answers most business calls during business hours",
   "notification_preferences": {
     "email": "ben@benselectricsolutions.com",
     "sms": "403-975-1773"
@@ -534,7 +615,7 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
     "emergency client name and phone",
     "transfer phone number"
   ],
-  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "notes": "Ben is planning to incorporate in 2026, currently sole proprietor",
   "version": "v1",
   "pipeline": "demo_call"
 }</pre>
@@ -548,12 +629,12 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
   "contact_email": "ben@benselectricsolutions.com",
   "contact_phone": "403-975-1773",
   "business_hours": {
-    "days": null,
-    "start": null,
-    "end": null,
+    "days": "Monday to Friday",
+    "start": "8:30",
+    "end": "5:00",
     "timezone": "America/Edmonton"
   },
-  "office_address": "SE Calgary area, Calgary, Alberta, Canada",
+  "office_address": "SE Calgary area",
   "services_supported": [
     "service calls",
     "residential work",
@@ -582,45 +663,43 @@ Thank you for calling Ben's Electric Solutions, and we look forward to assisting
     "fallback_phone": null,
     "special_clients": [
       {
-        "client_name": "property manager client with gas stations",
-        "contact_name": null,
-        "phone": null,
-        "email": null,
+        "client_name": "G&M Pressure Washing",
+        "contact_name": "Shelley Manley",
+        "phone": "403-870-8494",
+        "email": "gm_pressurewash@yahoo.ca",
         "reason": "needs immediate response"
       }
     ]
   },
   "non_emergency_routing_rules": {
-    "during_hours": null,
+    "during_hours": "Clara answers most business calls",
     "after_hours": "defer to next business day"
   },
   "call_transfer_rules": {
-    "transfer_to": "Ben Penoyer",
+    "transfer_to": "Ben",
     "transfer_number": null,
     "timeout_seconds": null,
     "if_transfer_fails": null
   },
   "pricing_info": {
-    "service_call_fee": null,
-    "hourly_rate": null,
-    "mention_to_caller": null
+    "service_call_fee": "$115",
+    "hourly_rate": "$98",
+    "mention_to_caller": "yes, if asked"
   },
   "integration_constraints": [
-    "Clara integration in progress, not yet live"
+    "Clara integration with Jobber in progress"
   ],
   "crm_system": "Jobber",
-  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one property manager client with gas stations",
-  "office_hours_flow_summary": "Clara will answer most business calls during business hours",
+  "after_hours_flow_summary": "Ben is personally on call after hours, but only for emergency calls from one specific property manager client",
+  "office_hours_flow_summary": "Clara answers most business calls during business hours",
   "notification_preferences": {
-    "email": "ben@benselectricsolutions.com",
+    "email": "info@benselectricsolutionsteam.com",
     "sms": "403-975-1773"
   },
   "questions_or_unknowns": [
-    "exact business hours",
-    "emergency client name and phone",
-    "transfer phone number"
+    "exact transfer phone number"
   ],
-  "notes": "Ben is currently handling all calls himself, but wants Clara to answer most business calls 24/7. He also wants Clara to filter spam and sales calls.",
+  "notes": "Ben is planning to incorporate in 2026, currently sole proprietor",
   "version": "v2",
   "pipeline": "onboarding_call"
 }</pre>

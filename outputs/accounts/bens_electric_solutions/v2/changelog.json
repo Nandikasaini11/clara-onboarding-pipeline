@@ -3,7 +3,93 @@
   "company_name": "Ben's Electric Solutions",
   "from_version": "v1",
   "to_version": "v2",
-  "generated_at": "2026-03-05T18:49:42.061258",
-  "total_changes": 0,
-  "changes": []
+  "generated_at": "2026-03-06T09:58:22.144209",
+  "total_changes": 9,
+  "changes": [
+    {
+      "field": "business_hours.days",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "Monday to Friday",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "business_hours.start",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "8:30",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "business_hours.end",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "5:00",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "change_type": "updated",
+      "old_value": [
+        "exact business hours",
+        "emergency client name and phone",
+        "transfer phone number"
+      ],
+      "new_value": [
+        "exact transfer phone number"
+      ],
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "pricing_info.hourly_rate",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "$98",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "pricing_info.mention_to_caller",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "yes, if asked",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "pricing_info.service_call_fee",
+      "change_type": "updated",
+      "old_value": null,
+      "new_value": "$115",
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "emergency_routing_rules.special_clients",
+      "change_type": "updated",
+      "old_value": [
+        {
+          "client_name": "property manager client with gas stations",
+          "contact_name": null,
+          "phone": null,
+          "email": null,
+          "reason": "needs immediate response"
+        }
+      ],
+      "new_value": [
+        {
+          "client_name": "G&M Pressure Washing",
+          "contact_name": "Shelley Manley",
+          "phone": "403-870-8494",
+          "email": "gm_pressurewash@yahoo.ca",
+          "reason": "needs immediate response"
+        }
+      ],
+      "reason": "Updated based on confirmation in onboarding call"
+    },
+    {
+      "field": "notification_preferences.email",
+      "change_type": "updated",
+      "old_value": "ben@benselectricsolutions.com",
+      "new_value": "info@benselectricsolutionsteam.com",
+      "reason": "Updated based on confirmation in onboarding call"
+    }
+  ]
 }
